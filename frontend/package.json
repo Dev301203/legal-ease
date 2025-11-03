@@ -17,7 +17,7 @@
     "@tanstack/react-query-devtools": "^5.90.2",
     "@tanstack/react-router": "^1.133.32",
     "@types/dagre": "^0.7.53",
-    "@xyflow/react": "^12.9.0",
+    "@xyflow/react": "^12.9.2",
     "axios": "1.13.0",
     "dagre": "^0.8.5",
     "form-data": "4.0.4",
